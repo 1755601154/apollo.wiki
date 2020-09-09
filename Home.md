@@ -1,0 +1,5 @@
+本地在idea里面启动需要注意：
+1.先启动ConfigServiceApplication，配置的springboot命令为：-Dapollo_profile=github  -Dspring.datasource.url=jdbc:mysql://localhost:3306/ApolloConfigDB?characterEncoding=utf8&useSSL=false&serverTimezone=GMT%2B8  -Dspring.datasource.username=root  -Dspring.datasource.password=  -Deureka.client.register-with-eureka=true  -Deureka.client.fetch-registry=true
+2.然后启动AdminServiceApplication，配置的springboot命令为：-Dapollo_profile=github  -Dspring.datasource.url=jdbc:mysql://localhost:3306/ApolloConfigDB?characterEncoding=utf8&useSSL=false&serverTimezone=GMT%2B8  -Dspring.datasource.username=root  -Dspring.datasource.password=  -Deureka.client.register-with-eureka=true  -Deureka.client.fetch-registry=true
+3.最后启动PortalApplication，配置的springboot命令为：-Dapollo_profile=github,auth -Ddev_meta=http://localhost:8080 -Dserver.port=8070 -Dspring.datasource.url=jdbc:mysql://localhost:3306/ApolloPortalDB?characterEncoding=utf8&useSSL=false&serverTimezone=GMT%2B8 -Dspring.datasource.username=root -Dspring.datasource.password=
+4.浏览器输入地址：https:localhost:8070
